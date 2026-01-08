@@ -1,1 +1,0 @@
-Display markdown files as widgets on the home screen
