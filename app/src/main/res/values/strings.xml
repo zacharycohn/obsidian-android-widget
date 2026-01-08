@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Obsidian Quick Append</string>
+
+    <string name="widget_title_default">Quick append</string>
+    <string name="widget_hint">Tap to add a line to your note</string>
+
+    <string name="config_title">Configure widget</string>
+    <string name="config_vault_hint">Vault name (exact, spaces OK)</string>
+    <string name="config_file_hint">File path (vault-relative, e.g. Inbox/Quick Capture.md)</string>
+    <string name="config_help">This widget appends text via Obsidian URI (obsidian://). Your values are URI-encoded automatically.</string>
+    <string name="config_save">Save</string>
+
+    <string name="capture_title">Append to Obsidian</string>
+    <string name="capture_hint">Type text to append…</string>
+    <string name="capture_cancel">Cancel</string>
+    <string name="capture_append">Append</string>
+
+    <string name="main_title">Obsidian Quick Append</string>
+    <string name="main_body">Add the widget to your home screen and configure it with a vault name and file path. Then tap the widget to append text via Obsidian URI.</string>
+
+    <string name="error_missing_config">Widget is not configured.</string>
+    <string name="error_obsidian_not_found">Obsidian is not installed (no app can handle obsidian:// links).</string>
+    <string name="error_empty_text">Nothing to append.</string>
+    <string name="sent_to_obsidian">Sent to Obsidian.</string>
+</resources>
+
